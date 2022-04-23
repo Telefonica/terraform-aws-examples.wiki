@@ -36,15 +36,3 @@ Render
 |LOW|[aws-vpc-add-description-to-security-group-rule](https://aquasecurity.github.io/tfsec/v1.18.0/checks/aws/vpc/add-description-to-security-group-rule/)|[main.tf](https://github.com/telefonica/terraform-aws-examples/blob/main.tf#L43-L48)|Security group rule does not have a description.|Descriptions provide context for the firewall rule reasons|Add descriptions for all security groups rules|
 ***
 Date: 2022-04-23
-Settings
-Show whitespaces
-Use dummy values JSON YAML
-Values
-{
-    "name": "John",
-    "test": true
-}
-Custom Filters
-
-    leetify: Leetify text ('a' becomes '4', 'e' becomes '3', etc.)
-
